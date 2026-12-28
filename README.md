@@ -1,5 +1,13 @@
 # Morrow Studio — Simple Static Website
 
+**Codveda Technologies · Web Development · Level 1, Task 1**  
+Intern: Zhir Araz Kamal
+
+## Quick walkthrough
+
+Open `index.html`, follow About and Contact, then return home using the studio logo. The email link opens a draft in your mail app. At 320px, the About photo should stay inside the text column. At 768px, the circular stamp should stay inside the viewport.
+
+
 A three-page, responsive static website created for **Level 1 — Task 1: Build a Simple Static Website**.
 
 Morrow Studio is a fictional independent creative studio. The concept provides a consistent subject and visual identity across the Home, About, and Contact pages.
