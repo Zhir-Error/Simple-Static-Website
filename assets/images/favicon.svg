@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <circle cx="32" cy="32" r="32" fill="#d66a45"/>
-  <text x="31" y="43" fill="#fffefa" font-family="Georgia,serif" font-size="39" text-anchor="middle">m.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60"><path fill="#ed4725" d="M0 60V0h12l18 27L48 0h12v60H44V29L30 49 16 29v31Z"/></svg>

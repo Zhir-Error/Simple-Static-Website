@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 620" fill="#34201e" font-family="Arial, sans-serif">
+  <defs><filter id="grain"><feTurbulence baseFrequency=".54" numOctaves="3" stitchTiles="stitch"/></filter></defs>
+  <rect width="480" height="620" fill="#ff6643"/>
+  <text x="20" y="104" font-weight="900" font-size="113" letter-spacing="-7" textLength="435" lengthAdjust="spacingAndGlyphs">AZMAR</text>
+  <text x="25" y="134" font-size="14" letter-spacing="3">SULAYMANIYAH</text><text x="451" y="134" text-anchor="end" font-size="14">35° 36′ N</text>
+  <circle cx="309" cy="315" r="136" fill="#ffe194"/>
+  <path d="M0 430 82 370 122 375 167 348 192 354 231 321 248 330 303 283 346 316 372 313 480 386V620H0Z"/>
+  <g fill="none" stroke="#ff6441" stroke-width="3">
+    <path transform="translate(0 0)" d="M-5 455 Q90 361 174 381L235 352 Q252 347 310 303 Q340 336 369 334L490 416"/>
+    <path transform="translate(0 16)" d="M-5 455 Q94 363 174 381L235 352 Q252 347 310 306 Q340 339 369 334L490 416"/>
+    <path transform="translate(0 32)" d="M-5 455 Q98 365 174 381L235 352 Q252 347 310 309 Q340 342 369 334L490 416"/>
+    <path transform="translate(0 48)" d="M-5 455 Q102 367 174 381L235 352 Q252 347 310 312 Q340 345 369 334L490 416"/>
+    <path transform="translate(0 64)" d="M-5 455 Q106 369 174 381L235 352 Q252 347 310 315 Q340 348 369 334L490 416"/>
+    <path transform="translate(0 80)" d="M-5 455 Q110 371 174 381L235 352 Q252 347 310 318 Q340 351 369 334L490 416"/>
+    <path transform="translate(0 96)" d="M-5 455 Q114 373 174 381L235 352 Q252 347 310 321 Q340 354 369 334L490 416"/>
+    <path transform="translate(0 112)" d="M-5 455 Q118 375 174 381L235 352 Q252 347 310 324 Q340 357 369 334L490 416"/>
+    <path transform="translate(0 128)" d="M-5 455 Q122 377 174 381L235 352 Q252 347 310 327 Q340 360 369 334L490 416"/>
+    <path transform="translate(0 144)" d="M-5 455 Q126 379 174 381L235 352 Q252 347 310 330 Q340 363 369 334L490 416"/>
+    <path transform="translate(0 160)" d="M-5 455 Q130 381 174 381L235 352 Q252 347 310 333 Q340 366 369 334L490 416"/>
+    <path transform="translate(0 176)" d="M-5 455 Q134 383 174 381L235 352 Q252 347 310 336 Q340 369 369 334L490 416"/>
+    <path transform="translate(0 192)" d="M-5 455 Q138 385 174 381L235 352 Q252 347 310 339 Q340 372 369 334L490 416"/>
+    <path transform="translate(0 208)" d="M-5 455 Q142 387 174 381L235 352 Q252 347 310 342 Q340 375 369 334L490 416"/>
+    <path transform="translate(0 224)" d="M-5 455 Q146 389 174 381L235 352 Q252 347 310 345 Q340 378 369 334L490 416"/>
+    <path transform="translate(0 240)" d="M-5 455 Q150 391 174 381L235 352 Q252 347 310 348 Q340 381 369 334L490 416"/>
+    <path transform="translate(0 256)" d="M-5 455 Q154 393 174 381L235 352 Q252 347 310 351 Q340 384 369 334L490 416"/>
+    <path transform="translate(0 272)" d="M-5 455 Q158 395 174 381L235 352 Q252 347 310 354 Q340 387 369 334L490 416"/>
+  </g>
+  <rect width="480" height="620" filter="url(#grain)" opacity=".29" style="mix-blend-mode:multiply"/>
+</svg>
